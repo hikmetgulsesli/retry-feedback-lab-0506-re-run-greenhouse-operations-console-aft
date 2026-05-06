@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Greenhouse Operations Console - Insights</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-on-surface": "#283044",
+                      "outline-variant": "#434655",
+                      "surface-variant": "#2d3449",
+                      "on-tertiary-fixed-variant": "#7d2d00",
+                      "on-secondary-fixed-variant": "#3a485b",
+                      "on-primary-fixed-variant": "#003ea8",
+                      "on-error": "#690005",
+                      "surface-container-low": "#131b2e",
+                      "error-container": "#93000a",
+                      "on-tertiary": "#581e00",
+                      "tertiary-fixed-dim": "#ffb596",
+                      "on-primary": "#002a78",
+                      "on-background": "#dae2fd",
+                      "inverse-surface": "#dae2fd",
+                      "primary-container": "#2563eb",
+                      "primary": "#b4c5ff",
+                      "secondary-fixed-dim": "#b9c7df",
+                      "on-primary-container": "#eeefff",
+                      "surface-container": "#171f33",
+                      "secondary": "#b9c7df",
+                      "surface-container-highest": "#2d3449",
+                      "on-error-container": "#ffdad6",
+                      "inverse-primary": "#0053db",
+                      "on-surface": "#dae2fd",
+                      "primary-fixed": "#dbe1ff",
+                      "tertiary": "#ffb596",
+                      "on-secondary-container": "#abb9d1",
+                      "on-tertiary-fixed": "#360f00",
+                      "surface-tint": "#b4c5ff",
+                      "error": "#ffb4ab",
+                      "surface-container-lowest": "#060e20",
+                      "on-secondary-fixed": "#0d1c2e",
+                      "surface-bright": "#31394d",
+                      "tertiary-fixed": "#ffdbcd",
+                      "surface": "#0b1326",
+                      "outline": "#8d90a0",
+                      "surface-container-high": "#222a3d",
+                      "secondary-fixed": "#d5e3fc",
+                      "tertiary-container": "#bc4800",
+                      "primary-fixed-dim": "#b4c5ff",
+                      "surface-dim": "#0b1326",
+                      "on-primary-fixed": "#00174b",
+                      "on-secondary": "#233144",
+                      "background": "#0b1326",
+                      "on-tertiary-container": "#ffede6",
+                      "on-surface-variant": "#c3c6d7",
+                      "secondary-container": "#3c4a5e"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "md": "16px",
+                      "lg": "24px",
+                      "xs": "4px",
+                      "margin": "24px",
+                      "xl": "48px",
+                      "base": "8px",
+                      "gutter": "16px",
+                      "sm": "8px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "display": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "h1": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "h2": [
+                              "Inter"
+                      ],
+                      "code": [
+                              "monospace"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "h1": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "h2": [
+                              "20px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "code": [
+                              "13px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "letterSpacing": "0",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+            },
+          }
+        }
+      </script>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased overflow-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 w-[calc(100%-280px)] z-40 border-b border-outline-variant bg-surface flex items-center justify-between px-lg h-16">
+<div class="flex items-center gap-md">
+<span class="font-h1 text-h1 font-bold text-primary">Greenhouse Operations Console</span>
+</div>
+<div class="flex items-center gap-lg">
+<div class="relative focus-within:ring-2 focus-within:ring-primary rounded-lg">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="bg-surface-container-low border border-outline-variant text-on-surface rounded-lg pl-xl pr-sm py-sm focus:outline-none w-64" placeholder="Search..." type="text"/>
+</div>
+<div class="flex items-center gap-sm">
+<button class="p-sm text-on-surface-variant hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary rounded-lg">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-sm text-on-surface-variant hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary rounded-lg">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</button>
+</div>
+<button class="bg-primary-container text-on-primary-container px-md py-sm rounded-lg hover:bg-inverse-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-surface font-label-sm">
+                Create Lead
+            </button>
+<img alt="User Profile" class="w-8 h-8 rounded-full border border-outline-variant object-cover" data-alt="A close up, high quality headshot of a professional individual in a corporate setting. The lighting is balanced and the subject is looking directly at the camera. The background is a blurred office environment, adhering to the dark mode aesthetic of the UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXmImwQYU_JDFlLqOGTz8zcYUbCuS8i9VsgpqCjQCOCYZYDRpw0UW7hd2Linrv_nS8fWOL8AQvS1YRZuG0vRP8xLd_2qdu8fqrKIQB409VPpRkWNTOd6Cjqb54--Mx9UsldMtCSwaGQQIgpbJvhlTLby5Oakm5rYfrYnlJyvxDolkRIpvJACpjY88CEWj2f3brTXzQKLbjgZ6yd67KXlxEjysOZPO-cdJon3erYqA95RLFFGki_16-yrpNLdIRKIM1riDU08l1rkA_"/>
+</div>
+</header>
+<!-- SideNavBar -->
+<aside class="fixed h-full w-[280px] left-0 top-0 border-r border-outline-variant bg-surface flex flex-col p-md z-50">
+<div class="flex items-center gap-md mb-xl px-sm">
+<img alt="Greenhouse Logo" class="w-10 h-10 rounded bg-primary-container p-1 object-contain" data-alt="A minimalist, modern corporate logo featuring a stylized geometric shape in a vibrant primary blue color, set against a very dark, near-black background. The logo suggests growth or structure, fitting for a B2B operations tool." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq4j7kt2o9GDWfmy3gjWvhbuc3o-ac5j98wt3xohbDkx6w63EgCRk649phJjpZVu8oXhap_nTb3IOOWq8VYtaZetzcxQIdK3_u9GJEHMTsAoqwMHP-74xqDZwIaB2nK1LzpsZ4JFpxJ3WoqqN5JFQAXuv39Ncz4riiwLem7_vrctv8lYr3O7-TH7nCiYD9-DIlIigtVmKC0OoLyL-e6zT-ywkT5SmtXgzd0W2hyvkVLiBjtMx4m0QAiLiMREsnp1S8rAzVAdFqqiZH"/>
+<div>
+<h1 class="font-h2 text-h2 text-primary m-0 leading-tight">Greenhouse Ops</h1>
+<span class="text-on-surface-variant text-label-sm font-label-sm">v2.4.0</span>
+</div>
+</div>
+<nav class="flex-1 flex flex-col gap-sm">
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant hover:bg-surface-container-highest transition-colors scale-98 active:scale-95 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-body-md text-body-md">Leads</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant hover:bg-surface-container-highest transition-colors scale-98 active:scale-95 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="view_kanban">view_kanban</span>
+<span class="font-body-md text-body-md">Pipeline</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm bg-primary-container text-on-primary-container rounded-lg scale-98 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="analytics" data-weight="fill" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-body-md text-body-md font-bold">Insights</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant hover:bg-surface-container-highest transition-colors scale-98 active:scale-95 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-body-md text-body-md">Settings</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant hover:bg-surface-container-highest transition-colors scale-98 active:scale-95 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-body-md text-body-md">Support</span>
+</a>
+</nav>
+<div class="mt-auto pt-md border-t border-outline-variant">
+<button class="w-full flex items-center gap-md px-md py-sm text-on-surface-variant hover:bg-surface-container-highest transition-colors scale-98 active:scale-95 rounded-lg">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-body-md text-body-md">Log Out</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-[280px] mt-16 p-lg h-[calc(100vh-64px)] overflow-y-auto bg-surface-container-lowest">
+<!-- Header -->
+<div class="mb-lg flex justify-between items-end">
+<div>
+<h2 class="font-display text-display text-on-surface m-0">Insights Analytics</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">Key metrics and performance indicators for Q3.</p>
+</div>
+<div class="flex gap-sm">
+<button class="border border-outline-variant text-on-surface px-md py-sm rounded-lg hover:bg-surface-container-highest transition-colors flex items-center gap-sm">
+<span class="material-symbols-outlined text-sm">calendar_today</span>
+                    Last 30 Days
+                </button>
+<button class="border border-outline-variant text-on-surface px-md py-sm rounded-lg hover:bg-surface-container-highest transition-colors flex items-center gap-sm">
+<span class="material-symbols-outlined text-sm">download</span>
+                    Export
+                </button>
+</div>
+</div>
+<!-- Top Row: Stat Cards (Bento Grid Style) -->
+<div class="grid grid-cols-4 gap-md mb-lg">
+<!-- Card 1 -->
+<div class="bg-surface border border-outline-variant rounded-xl p-md flex flex-col justify-between hover:border-primary transition-colors group">
+<div class="flex justify-between items-start mb-md">
+<span class="text-on-surface-variant font-label-sm uppercase tracking-wider">Total Leads</span>
+<div class="bg-surface-container-high p-xs rounded">
+<span class="material-symbols-outlined text-primary text-lg group-hover:scale-110 transition-transform">group</span>
+</div>
+</div>
+<div>
+<div class="font-display text-display text-on-surface">1,248</div>
+<div class="flex items-center gap-xs mt-xs text-primary text-label-sm">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+12.5% vs last month</span>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface border border-outline-variant rounded-xl p-md flex flex-col justify-between hover:border-primary transition-colors group">
+<div class="flex justify-between items-start mb-md">
+<span class="text-on-surface-variant font-label-sm uppercase tracking-wider">Conversion Rate</span>
+<div class="bg-surface-container-high p-xs rounded">
+<span class="material-symbols-outlined text-primary text-lg group-hover:scale-110 transition-transform">percent</span>
+</div>
+</div>
+<div>
+<div class="font-display text-display text-on-surface">24.8%</div>
+<div class="flex items-center gap-xs mt-xs text-primary text-label-sm">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+2.1% vs last month</span>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface border border-outline-variant rounded-xl p-md flex flex-col justify-between hover:border-primary transition-colors group relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex justify-between items-start mb-md relative z-10">
+<span class="text-on-surface-variant font-label-sm uppercase tracking-wider">Won Value</span>
+<div class="bg-surface-container-high p-xs rounded">
+<span class="material-symbols-outlined text-tertiary text-lg group-hover:scale-110 transition-transform">payments</span>
+</div>
+</div>
+<div class="relative z-10">
+<div class="font-display text-display text-on-surface">$842k</div>
+<div class="flex items-center gap-xs mt-xs text-primary text-label-sm">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+18.4% vs last month</span>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface border border-outline-variant rounded-xl p-md flex flex-col justify-between hover:border-error transition-colors group">
+<div class="flex justify-between items-start mb-md">
+<span class="text-on-surface-variant font-label-sm uppercase tracking-wider">Lost Count</span>
+<div class="bg-surface-container-high p-xs rounded">
+<span class="material-symbols-outlined text-error text-lg group-hover:scale-110 transition-transform">cancel</span>
+</div>
+</div>
+<div>
+<div class="font-display text-display text-on-surface">142</div>
+<div class="flex items-center gap-xs mt-xs text-error text-label-sm">
+<span class="material-symbols-outlined text-sm">trending_down</span>
+<span>-4.2% vs last month</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Middle Row: Charts -->
+<div class="grid grid-cols-3 gap-md mb-lg h-72">
+<!-- Line Chart (takes 2 cols) -->
+<div class="col-span-2 bg-surface border border-outline-variant rounded-xl p-md flex flex-col">
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-h2 text-h2 text-on-surface">Weekly Follow-ups</h3>
+<button class="text-on-surface-variant hover:text-primary"><span class="material-symbols-outlined">more_horiz</span></button>
+</div>
+<div class="flex-1 relative w-full flex items-end gap-2 pb-6 px-4">
+<!-- Y-axis labels -->
+<div class="absolute left-0 top-0 bottom-6 flex flex-col justify-between text-xs text-on-surface-variant pr-2 text-right w-8">
+<span>100</span>
+<span>75</span>
+<span>50</span>
+<span>25</span>
+<span>0</span>
+</div>
+<!-- Horizontal grid lines -->
+<div class="absolute left-8 right-4 top-2 bottom-6 flex flex-col justify-between pointer-events-none">
+<div class="border-t border-outline-variant/30 w-full"></div>
+<div class="border-t border-outline-variant/30 w-full"></div>
+<div class="border-t border-outline-variant/30 w-full"></div>
+<div class="border-t border-outline-variant/30 w-full"></div>
+<div class="border-t border-outline-variant w-full"></div>
+</div>
+<!-- Chart Line (Simulated with SVG for aesthetics) -->
+<div class="absolute inset-0 left-8 right-4 top-2 bottom-6 pointer-events-none overflow-hidden">
+<svg class="w-full h-full" height="100%" preserveaspectratio="none" viewbox="0 0 100 100" width="100%">
+<defs>
+<lineargradient id="lineGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#2563eb" stop-opacity="0.3"></stop>
+<stop offset="100%" stop-color="#2563eb" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<path d="M0,80 Q10,70 20,40 T40,50 T60,20 T80,30 T100,10 L100,100 L0,100 Z" fill="url(#lineGrad)"></path>
+<path d="M0,80 Q10,70 20,40 T40,50 T60,20 T80,30 T100,10" fill="none" stroke="#2563eb" stroke-width="2"></path>
+<!-- Data Points -->
+<circle class="hover:r-4 transition-all cursor-pointer pointer-events-auto" cx="20" cy="40" fill="#0b1326" r="3" stroke="#2563eb" stroke-width="2"></circle>
+<circle class="hover:r-4 transition-all cursor-pointer pointer-events-auto" cx="40" cy="50" fill="#0b1326" r="3" stroke="#2563eb" stroke-width="2"></circle>
+<circle class="hover:r-4 transition-all cursor-pointer pointer-events-auto" cx="60" cy="20" fill="#0b1326" r="3" stroke="#2563eb" stroke-width="2"></circle>
+<circle class="hover:r-4 transition-all cursor-pointer pointer-events-auto" cx="80" cy="30" fill="#0b1326" r="3" stroke="#2563eb" stroke-width="2"></circle>
+<circle class="hover:r-4 transition-all cursor-pointer pointer-events-auto" cx="100" cy="10" fill="#0b1326" r="3" stroke="#2563eb" stroke-width="2"></circle>
+</svg>
+</div>
+<!-- X-axis labels -->
+<div class="absolute bottom-0 left-8 right-4 flex justify-between text-xs text-on-surface-variant">
+<span>W1</span>
+<span>W2</span>
+<span>W3</span>
+<span>W4</span>
+<span>W5</span>
+</div>
+</div>
+</div>
+<!-- Bar Chart -->
+<div class="col-span-1 bg-surface border border-outline-variant rounded-xl p-md flex flex-col">
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-h2 text-h2 text-on-surface">Leads by Source</h3>
+<button class="text-on-surface-variant hover:text-primary"><span class="material-symbols-outlined">filter_list</span></button>
+</div>
+<div class="flex-1 flex flex-col justify-end gap-3 px-2 pb-6 relative">
+<!-- Bars -->
+<div class="w-full flex items-center gap-2 group cursor-pointer">
+<span class="w-16 text-right text-xs text-on-surface-variant truncate">Organic</span>
+<div class="flex-1 bg-surface-container-high h-4 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[80%] rounded-full group-hover:bg-inverse-primary transition-colors"></div>
+</div>
+<span class="text-xs text-on-surface font-semibold w-8">80%</span>
+</div>
+<div class="w-full flex items-center gap-2 group cursor-pointer">
+<span class="w-16 text-right text-xs text-on-surface-variant truncate">Referral</span>
+<div class="flex-1 bg-surface-container-high h-4 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full w-[45%] rounded-full group-hover:brightness-110 transition-all"></div>
+</div>
+<span class="text-xs text-on-surface font-semibold w-8">45%</span>
+</div>
+<div class="w-full flex items-center gap-2 group cursor-pointer">
+<span class="w-16 text-right text-xs text-on-surface-variant truncate">Direct</span>
+<div class="flex-1 bg-surface-container-high h-4 rounded-full overflow-hidden">
+<div class="bg-secondary h-full w-[30%] rounded-full group-hover:brightness-110 transition-all"></div>
+</div>
+<span class="text-xs text-on-surface font-semibold w-8">30%</span>
+</div>
+<div class="w-full flex items-center gap-2 group cursor-pointer">
+<span class="w-16 text-right text-xs text-on-surface-variant truncate">Social</span>
+<div class="flex-1 bg-surface-container-high h-4 rounded-full overflow-hidden">
+<div class="bg-outline-variant h-full w-[15%] rounded-full group-hover:brightness-110 transition-all"></div>
+</div>
+<span class="text-xs text-on-surface font-semibold w-8">15%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Row: Top Performers (Data Table) -->
+<div class="bg-surface border border-outline-variant rounded-xl overflow-hidden">
+<div class="p-md border-b border-outline-variant flex justify-between items-center bg-surface-container-low">
+<h3 class="font-h2 text-h2 text-on-surface m-0">Top Performers</h3>
+<button class="text-primary hover:text-inverse-primary text-sm font-semibold transition-colors">View All</button>
+</div>
+<div class="w-full">
+<div class="grid grid-cols-12 gap-4 px-md py-sm bg-surface text-xs font-semibold text-on-surface-variant uppercase tracking-wider border-b border-outline-variant">
+<div class="col-span-4">Agent Name</div>
+<div class="col-span-2 text-right">Leads Handled</div>
+<div class="col-span-2 text-right">Conversion</div>
+<div class="col-span-3 text-right">Revenue Gen</div>
+<div class="col-span-1 text-center">Trend</div>
+</div>
+<!-- Row 1 -->
+<div class="grid grid-cols-12 gap-4 px-md py-sm items-center hover:bg-surface-container-highest transition-colors border-b border-outline-variant/50 group cursor-pointer">
+<div class="col-span-4 flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold text-xs">AS</div>
+<div>
+<div class="text-on-surface font-semibold">Alex Sterling</div>
+<div class="text-on-surface-variant text-xs">Enterprise Sales</div>
+</div>
+</div>
+<div class="col-span-2 text-right text-on-surface font-code">245</div>
+<div class="col-span-2 text-right text-on-surface font-code">32.4%</div>
+<div class="col-span-3 text-right text-primary font-code font-semibold">$124,500</div>
+<div class="col-span-1 text-center text-primary">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="grid grid-cols-12 gap-4 px-md py-sm items-center hover:bg-surface-container-highest transition-colors border-b border-outline-variant/50 group cursor-pointer">
+<div class="col-span-4 flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-bold text-xs">MJ</div>
+<div>
+<div class="text-on-surface font-semibold">Maria Jenkins</div>
+<div class="text-on-surface-variant text-xs">Mid-Market</div>
+</div>
+</div>
+<div class="col-span-2 text-right text-on-surface font-code">198</div>
+<div class="col-span-2 text-right text-on-surface font-code">28.1%</div>
+<div class="col-span-3 text-right text-on-surface font-code">$98,200</div>
+<div class="col-span-1 text-center text-outline-variant">
+<span class="material-symbols-outlined text-sm">trending_flat</span>
+</div>
+</div>
+<!-- Row 3 -->
+<div class="grid grid-cols-12 gap-4 px-md py-sm items-center hover:bg-surface-container-highest transition-colors group cursor-pointer">
+<div class="col-span-4 flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold text-xs">RK</div>
+<div>
+<div class="text-on-surface font-semibold">Robert Kline</div>
+<div class="text-on-surface-variant text-xs">SMB Sales</div>
+</div>
+</div>
+<div class="col-span-2 text-right text-on-surface font-code">312</div>
+<div class="col-span-2 text-right text-on-surface font-code">15.2%</div>
+<div class="col-span-3 text-right text-on-surface font-code">$64,800</div>
+<div class="col-span-1 text-center text-error">
+<span class="material-symbols-outlined text-sm">trending_down</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

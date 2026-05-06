@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Greenhouse Ops - Leads</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#283044",
+                        "outline-variant": "#434655",
+                        "surface-variant": "#2d3449",
+                        "on-tertiary-fixed-variant": "#7d2d00",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "on-error": "#690005",
+                        "surface-container-low": "#131b2e",
+                        "error-container": "#93000a",
+                        "on-tertiary": "#581e00",
+                        "tertiary-fixed-dim": "#ffb596",
+                        "on-primary": "#002a78",
+                        "on-background": "#dae2fd",
+                        "inverse-surface": "#dae2fd",
+                        "primary-container": "#2563eb",
+                        "primary": "#b4c5ff",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "on-primary-container": "#eeefff",
+                        "surface-container": "#171f33",
+                        "secondary": "#b9c7df",
+                        "surface-container-highest": "#2d3449",
+                        "on-error-container": "#ffdad6",
+                        "inverse-primary": "#0053db",
+                        "on-surface": "#dae2fd",
+                        "primary-fixed": "#dbe1ff",
+                        "tertiary": "#ffb596",
+                        "on-secondary-container": "#abb9d1",
+                        "on-tertiary-fixed": "#360f00",
+                        "surface-tint": "#b4c5ff",
+                        "error": "#ffb4ab",
+                        "surface-container-lowest": "#060e20",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "surface-bright": "#31394d",
+                        "tertiary-fixed": "#ffdbcd",
+                        "surface": "#0b1326",
+                        "outline": "#8d90a0",
+                        "surface-container-high": "#222a3d",
+                        "secondary-fixed": "#d5e3fc",
+                        "tertiary-container": "#bc4800",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "surface-dim": "#0b1326",
+                        "on-primary-fixed": "#00174b",
+                        "on-secondary": "#233144",
+                        "background": "#0b1326",
+                        "on-tertiary-container": "#ffede6",
+                        "on-surface-variant": "#c3c6d7",
+                        "secondary-container": "#3c4a5e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "lg": "24px",
+                        "xs": "4px",
+                        "margin": "24px",
+                        "xl": "48px",
+                        "base": "8px",
+                        "gutter": "16px",
+                        "sm": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "display": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "h1": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "h2": ["Inter"],
+                        "code": ["monospace"]
+                    },
+                    "fontSize": {
+                        "body-md": ["14px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "display": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h1": ["24px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600" }],
+                        "h2": ["20px", { "lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "code": ["13px", { "lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased overflow-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- SideNavBar -->
+<aside class="bg-surface dark:bg-surface fixed h-full w-[280px] left-0 top-0 border-r border-outline-variant dark:border-outline-variant z-50">
+<div class="flex flex-col h-full p-md">
+<!-- Header -->
+<div class="flex items-center gap-md mb-xl px-sm">
+<img alt="Greenhouse Logo" class="w-8 h-8 rounded-DEFAULT object-cover flex-shrink-0" data-alt="A minimalist, geometric tech logo representing a stylized leaf or node structure. The design is rendered in sharp, utilitarian vector lines using a bright blue hue against a deep dark background. The visual style is highly technical, precise, and authoritative, suitable for a corporate B2B operations software platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAExzM3KMFo0R-Wk56zat2ccB0AzZ2YsUQAgHpML7rjjTyftovDpMGe7G7OtU908fXa2eHNDPTWCD_97RI0vvgsLteO9bbI8HHdcze317ZKInEk4fQiCDJ4BSg8psVXfQIUxdWzxSQirbl2Zhf5uASfvETjJbvfUKqpMh_XKhoHXXJKRkFgFq_vBtU4QOzpga2JM0g_Epcd1-c3PvoCmUdt8Wi5lytdxH2eGhhJ7MJihdas6HZhVeDxtfYfo1weAyhwAxUfi1Aanv4S"/>
+<div>
+<h1 class="font-h1 text-h1 text-primary dark:text-primary leading-tight tracking-tight">Greenhouse Ops</h1>
+<span class="font-label-sm text-label-sm text-on-surface-variant">v2.4.0</span>
+</div>
+</div>
+<!-- Navigation Tabs -->
+<nav class="flex-1 space-y-sm">
+<!-- Active Tab: Leads -->
+<a class="flex items-center gap-md px-md py-sm bg-primary-container dark:bg-primary-container text-on-primary-container dark:text-on-primary-container rounded-lg font-label-sm text-label-sm scale-98 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+                    Leads
+                </a>
+<!-- Inactive Tabs -->
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-highest dark:hover:bg-surface-container-highest transition-colors rounded-lg font-label-sm text-label-sm scale-98 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="view_kanban">view_kanban</span>
+                    Pipeline
+                </a>
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-highest dark:hover:bg-surface-container-highest transition-colors rounded-lg font-label-sm text-label-sm scale-98 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+                    Insights
+                </a>
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-highest dark:hover:bg-surface-container-highest transition-colors rounded-lg font-label-sm text-label-sm scale-98 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                    Settings
+                </a>
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-highest dark:hover:bg-surface-container-highest transition-colors rounded-lg font-label-sm text-label-sm scale-98 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+                    Support
+                </a>
+</nav>
+<!-- Footer -->
+<div class="mt-auto pt-lg border-t border-outline-variant">
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-highest dark:hover:bg-surface-container-highest transition-colors rounded-lg font-label-sm text-label-sm scale-98 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+                    Log Out
+                </a>
+</div>
+</div>
+</aside>
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface fixed top-0 right-0 w-[calc(100%-280px)] z-40 border-b border-outline-variant dark:border-outline-variant">
+<div class="flex items-center justify-between px-lg h-16 w-full">
+<!-- Left Side: Product Name & Search -->
+<div class="flex items-center gap-lg flex-1">
+<span class="font-h2 text-h2 text-primary dark:text-primary-fixed-dim whitespace-nowrap hidden lg:block">Greenhouse Operations Console</span>
+<!-- Search Bar Placeholder -->
+<div class="relative w-full max-w-md focus-within:ring-2 focus-within:ring-primary rounded-lg transition-all ml-auto lg:ml-0">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full bg-surface-container-highest border border-outline-variant text-on-surface rounded-lg pl-xl pr-md py-sm font-body-md text-body-md placeholder-on-surface-variant focus:outline-none focus:border-primary" placeholder="Search..." type="text"/>
+</div>
+</div>
+<!-- Right Side: Actions & Profile -->
+<div class="flex items-center gap-md ml-lg">
+<!-- Trailing Icons -->
+<button class="p-sm rounded-full text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-highest transition-colors hover:text-primary dark:hover:text-primary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-sm rounded-full text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-highest transition-colors hover:text-primary dark:hover:text-primary-fixed-dim">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</button>
+<!-- Primary Action -->
+<button class="ml-sm bg-primary-container text-on-primary-container hover:bg-inverse-primary transition-colors px-md py-sm rounded-lg font-label-sm text-label-sm whitespace-nowrap">
+                    Create Lead
+                </button>
+<!-- Profile -->
+<div class="ml-sm h-8 w-8 rounded-full border border-outline-variant overflow-hidden flex-shrink-0">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A close-up, high-quality corporate headshot of a professional individual in a modern, dark-themed office environment. The lighting is cinematic and subtly dramatic, emphasizing a clean, authoritative B2B aesthetic. The overall color palette leans heavily into deep shadows, stark blacks, and crisp cool tones to match a high-density operations software interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIxUEAQTSAkad1y28IlOEsU2wPwVEkZBs-yrs_FuhjS91cxA3AEYoJ1PgRqFwiF2hBsNgnnQp8gbzIVDFU5Lr903a_IA5U3e_U6pESObGCwffwRyAhrikmH8g0BkHVr5gZbd9A6cJKNQBpLS3FRk2r6kJj5qYqEkxRlKDK5833YtPv4PS8fLEtiCZL9yKkzCIpIxq84bgHJeGnuopMxPJR533GaH24RFfuQlgvR4LojECz34kXhRVPfPOMe6N2hRcLyjEDu4HITat2"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Canvas: Empty State -->
+<main class="ml-[280px] mt-16 h-[calc(100vh-64px)] p-lg overflow-y-auto bg-background flex flex-col items-center justify-center">
+<div class="w-full max-w-2xl bg-surface-container flex flex-col items-center justify-center p-xl rounded-xl border border-outline-variant text-center relative overflow-hidden">
+<!-- Subtle background accent/glow for the empty state card to make it feel premium -->
+<div class="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent pointer-events-none"></div>
+<div class="h-24 w-24 rounded-full bg-surface-container-highest flex items-center justify-center mb-lg border border-outline border-opacity-30 relative z-10">
+<span class="material-symbols-outlined text-[48px] text-primary-fixed-dim" data-icon="person_add">person_add</span>
+</div>
+<h2 class="font-display text-display text-on-surface mb-sm tracking-tight relative z-10">No Leads Found</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mb-xl relative z-10">
+                Start building your pipeline by adding your first lead manually or importing from CSV.
+            </p>
+<div class="flex items-center gap-md relative z-10">
+<button class="bg-primary-container text-on-primary-container hover:bg-inverse-primary transition-colors px-lg py-[10px] rounded-lg font-label-sm text-label-sm flex items-center gap-sm">
+<span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+                    Create Your First Lead
+                </button>
+<button class="bg-transparent border border-outline-variant text-on-surface hover:bg-surface-container-highest hover:text-primary transition-colors px-lg py-[10px] rounded-lg font-label-sm text-label-sm flex items-center gap-sm">
+<span class="material-symbols-outlined text-[18px]" data-icon="upload_file">upload_file</span>
+                    Import CSV
+                </button>
+</div>
+</div>
+</main>
+</body></html>

@@ -1,0 +1,4186 @@
+{
+  "generatedAt": "2026-05-06T05:42:14.046Z",
+  "screenCount": 8,
+  "screens": {
+    "054911b1356644c4995604298812b8f3": {
+      "screenId": "054911b1356644c4995604298812b8f3",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "aside",
+          "layout": "flex-col",
+          "classes": [
+            "fixed",
+            "h-full",
+            "w-[280px]",
+            "left-0",
+            "top-0",
+            "border-r",
+            "border-outline-variant",
+            "bg-surface",
+            "flex",
+            "flex-col"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "ml-[280px]",
+            "w-[calc(100%-280px)]",
+            "min-h-screen",
+            "flex",
+            "flex-col",
+            "bg-background",
+            "relative"
+          ],
+          "childCount": 27
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "p-sm",
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "rounded-full",
+            "hover:bg-surface-container-highest"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "classes": [
+            "p-sm",
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "rounded-full",
+            "hover:bg-surface-container-highest"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/history",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "classes": [
+            "bg-primary-container",
+            "text-on-primary-container",
+            "px-md",
+            "py-sm",
+            "rounded-DEFAULT",
+            "font-label-sm",
+            "text-label-sm",
+            "hover:brightness-110",
+            "transition-all",
+            "active:scale-95",
+            "flex",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Cancel",
+          "classes": [
+            "font-label-sm",
+            "text-label-sm",
+            "text-on-surface-variant",
+            "hover:text-on-surface",
+            "hover:bg-surface-container-highest",
+            "px-lg",
+            "py-sm",
+            "rounded-DEFAULT",
+            "transition-colors",
+            "active:scale-95",
+            "border",
+            "border-transparent",
+            "hover:border-outline-variant",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary"
+          ],
+          "icon": null,
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Lead",
+          "classes": [
+            "font-label-sm",
+            "text-label-sm",
+            "bg-primary-container",
+            "text-on-primary-container",
+            "hover:brightness-110",
+            "px-lg",
+            "py-sm",
+            "rounded-DEFAULT",
+            "transition-all",
+            "active:scale-95",
+            "shadow-sm",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-background",
+            "flex",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": "save",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search operations...",
+          "placeholder": "Search operations...",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-highest",
+            "text-on-surface",
+            "border-none",
+            "rounded-DEFAULT",
+            "pl-xl",
+            "pr-md",
+            "py-sm",
+            "font-body-md",
+            "text-body-md",
+            "focus:ring-0",
+            "placeholder:text-outline",
+            "transition-colors"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "fullName",
+          "placeholder": "",
+          "name": "fullName",
+          "classes": [
+            "w-full",
+            "bg-surface-container-highest",
+            "text-on-surface",
+            "border",
+            "border-error",
+            "rounded-DEFAULT",
+            "px-md",
+            "py-sm",
+            "font-body-md",
+            "text-body-md",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-error",
+            "focus:border-transparent",
+            "transition-all",
+            "pr-10"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "e.g. Acme Corp",
+          "placeholder": "e.g. Acme Corp",
+          "name": "company",
+          "classes": [
+            "w-full",
+            "bg-surface-container-highest",
+            "text-on-surface",
+            "border",
+            "border-outline-variant",
+            "rounded-DEFAULT",
+            "px-md",
+            "py-sm",
+            "font-body-md",
+            "text-body-md",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:border-transparent",
+            "transition-all",
+            "hover:border-outline"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "select",
+          "label": "source",
+          "placeholder": "",
+          "name": "source",
+          "classes": [
+            "w-full",
+            "bg-surface-container-highest",
+            "text-on-surface",
+            "border",
+            "border-outline-variant",
+            "rounded-DEFAULT",
+            "px-md",
+            "py-sm",
+            "font-body-md",
+            "text-body-md",
+            "appearance-none",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:border-transparent",
+            "transition-all",
+            "hover:border-outline",
+            "cursor-pointer"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "number",
+          "label": "0.00",
+          "placeholder": "0.00",
+          "name": "value",
+          "classes": [
+            "w-full",
+            "bg-surface-container-highest",
+            "text-on-surface",
+            "border",
+            "border-outline-variant",
+            "rounded-DEFAULT",
+            "pl-[32px]",
+            "pr-md",
+            "py-sm",
+            "font-body-md",
+            "text-body-md",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:border-transparent",
+            "transition-all",
+            "hover:border-outline",
+            "appearance-none"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "select",
+          "label": "status",
+          "placeholder": "",
+          "name": "status",
+          "classes": [
+            "w-full",
+            "bg-surface-container-highest",
+            "text-on-surface",
+            "border",
+            "border-outline-variant",
+            "rounded-DEFAULT",
+            "px-md",
+            "py-sm",
+            "font-body-md",
+            "text-body-md",
+            "appearance-none",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:border-transparent",
+            "transition-all",
+            "hover:border-outline",
+            "cursor-pointer"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "date",
+          "label": "date",
+          "placeholder": "",
+          "name": "date",
+          "classes": [
+            "w-full",
+            "bg-surface-container-highest",
+            "text-on-surface",
+            "border",
+            "border-outline-variant",
+            "rounded-DEFAULT",
+            "pl-10",
+            "pr-md",
+            "py-sm",
+            "font-body-md",
+            "text-body-md",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:border-transparent",
+            "transition-all",
+            "hover:border-outline",
+            "cursor-pointer",
+            "custom-date-input"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "textarea",
+          "label": "Describe the specific next step required to advance this lead...",
+          "placeholder": "Describe the specific next step required to advance this lead...",
+          "name": "nextAction",
+          "classes": [
+            "w-full",
+            "bg-surface-container-highest",
+            "text-on-surface",
+            "border",
+            "border-outline-variant",
+            "rounded-DEFAULT",
+            "px-md",
+            "py-sm",
+            "font-body-md",
+            "text-body-md",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:border-transparent",
+            "transition-all",
+            "hover:border-outline",
+            "resize-y",
+            "min-h-[80px]"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "view_kanban",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "analytics",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "spa",
+        "dashboard",
+        "view_kanban",
+        "analytics",
+        "settings",
+        "help",
+        "logout",
+        "search",
+        "notifications",
+        "history",
+        "add",
+        "chevron_right",
+        "person",
+        "error",
+        "target",
+        "expand_more",
+        "calendar_today",
+        "bolt",
+        "info",
+        "save"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAdpRddhpIm1NuvaWmYWMTlFImzL68nkt2OKDnD3_Sp63dfMmhqwSXwChXVMjJ2mpQ1znKa4sL1rVou5FR8_P1ZDy7kS1pqcy4EbnQE0_Voo7cnTTi9WL5Z6zMuaQtu0u9aHP8pj5gitqoSlnaXA4",
+          "alt": "User Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "inverse-on-surface": "#283044",
+        "outline-variant": "#434655",
+        "surface-variant": "#2d3449",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-secondary-fixed-variant": "#3a485b",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-error": "#690005",
+        "surface-container-low": "#131b2e",
+        "error-container": "#93000a",
+        "on-tertiary": "#581e00",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-primary": "#002a78",
+        "on-background": "#dae2fd",
+        "inverse-surface": "#dae2fd",
+        "primary-container": "#2563eb",
+        "primary": "#b4c5ff",
+        "secondary-fixed-dim": "#b9c7df",
+        "on-primary-container": "#eeefff",
+        "surface-container": "#171f33",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#2d3449",
+        "on-error-container": "#ffdad6",
+        "inverse-primary": "#0053db",
+        "on-surface": "#dae2fd",
+        "primary-fixed": "#dbe1ff",
+        "tertiary": "#ffb596",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-fixed": "#360f00",
+        "surface-tint": "#b4c5ff",
+        "error": "#ffb4ab",
+        "surface-container-lowest": "#060e20",
+        "on-secondary-fixed": "#0d1c2e",
+        "surface-bright": "#31394d",
+        "tertiary-fixed": "#ffdbcd",
+        "surface": "#0b1326",
+        "outline": "#8d90a0",
+        "surface-container-high": "#222a3d",
+        "secondary-fixed": "#d5e3fc",
+        "tertiary-container": "#bc4800",
+        "primary-fixed-dim": "#b4c5ff",
+        "surface-dim": "#0b1326",
+        "on-primary-fixed": "#00174b",
+        "on-secondary": "#233144",
+        "background": "#0b1326",
+        "on-tertiary-container": "#ffede6",
+        "on-surface-variant": "#c3c6d7",
+        "secondary-container": "#3c4a5e"
+      },
+      "fonts": [
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "icon": "logout",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "icon": "history",
+          "action": "navigate",
+          "route": "/history",
+          "expectedBehavior": "navigate:/history"
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Cancel",
+          "icon": null,
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Lead",
+          "icon": "save",
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "input",
+          "label": "Search operations...",
+          "type": "text",
+          "placeholder": "Search operations...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "fullName",
+          "type": "text",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "e.g. Acme Corp",
+          "type": "text",
+          "placeholder": "e.g. Acme Corp",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "source",
+          "type": "select",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "0.00",
+          "type": "number",
+          "placeholder": "0.00",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "status",
+          "type": "select",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "date",
+          "type": "date",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "Describe the specific next step required to advance this lead...",
+          "type": "textarea",
+          "placeholder": "Describe the specific next step required to advance this lead...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Create / Edit Lead"
+    },
+    "2d3d833a55774e199630b5bc33cdb2ba": {
+      "screenId": "2d3d833a55774e199630b5bc33cdb2ba",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "aside",
+          "layout": "absolute",
+          "classes": [
+            "fixed",
+            "h-full",
+            "w-[280px]",
+            "left-0",
+            "top-0",
+            "bg-surface",
+            "dark:bg-surface",
+            "border-r",
+            "border-outline-variant",
+            "dark:border-outline-variant"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "header",
+          "layout": "absolute",
+          "classes": [
+            "fixed",
+            "top-0",
+            "right-0",
+            "w-[calc(100%-280px)]",
+            "z-40",
+            "bg-surface",
+            "dark:bg-surface",
+            "border-b",
+            "border-outline-variant",
+            "dark:border-outline-variant"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "pt-16",
+            "p-lg",
+            "flex-1",
+            "overflow-y-auto"
+          ],
+          "childCount": 10
+        },
+        {
+          "tag": "aside",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "top-0",
+            "right-0",
+            "h-full",
+            "w-[360px]",
+            "max-w-full",
+            "bg-surface",
+            "shadow-2xl",
+            "z-[110]",
+            "flex"
+          ],
+          "childCount": 16
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "p-sm",
+            "rounded-full",
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:text-primary",
+            "dark:hover:text-primary-fixed-dim",
+            "transition-colors"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "classes": [
+            "p-sm",
+            "rounded-full",
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:text-primary",
+            "dark:hover:text-primary-fixed-dim",
+            "transition-colors"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/history",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "classes": [
+            "bg-primary-container",
+            "text-on-primary-container",
+            "font-label-sm",
+            "text-label-sm",
+            "px-md",
+            "py-sm",
+            "rounded-lg",
+            "hover:brightness-110",
+            "transition-all",
+            "shadow-sm"
+          ],
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Close Profile Panel",
+          "classes": [
+            "absolute",
+            "top-md",
+            "right-md",
+            "p-sm",
+            "rounded-full",
+            "text-on-surface-variant",
+            "hover:text-on-surface",
+            "hover:bg-surface-container-highest",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary"
+          ],
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Sign Out",
+          "classes": [
+            "w-full",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-sm",
+            "px-md",
+            "py-sm",
+            "border",
+            "border-outline-variant",
+            "rounded-lg",
+            "text-on-surface",
+            "hover:bg-surface-container-highest",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "transition-colors",
+            "group"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#",
+          "expectedRoute": "#"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search...",
+          "placeholder": "Search...",
+          "name": "",
+          "classes": [
+            "bg-transparent",
+            "border-none",
+            "text-on-surface",
+            "font-body-md",
+            "text-body-md",
+            "placeholder:text-on-surface-variant",
+            "focus:outline-none",
+            "w-48"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "view_kanban",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md",
+            "font-medium"
+          ],
+          "icon": "analytics",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "spa",
+        "dashboard",
+        "view_kanban",
+        "analytics",
+        "settings",
+        "help",
+        "logout",
+        "search",
+        "notifications",
+        "history",
+        "close",
+        "person",
+        "tune"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCTUlU45ai3e-5fjIYPz7_mxfZAcas7Sh1tukkz9RowRYI2IN7HcERNcaQlQxruM5QpQPDTRESL0Gi8t9yPnaSQzRJyEAkoSB9fi21_B_z1y5rrSNdZSjhiViIn2RpvaAANcnuM0y-1aHaZSNgwjW",
+          "alt": "User Profile"
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuD2UJWka6xCKwHez0iFEBRxoHOqAf0ySBn2RVTtIFwKWq4raW6UpYv7KQc2oWnDIgtjRpfdU66hyJ15GOeVrY9qzos7Z42NvxDo8RwNcFEFvor8x1mK8henWnV6R9ISaSWrb-xhNl9VXzYTHlKgak",
+          "alt": "Alex Ops"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "inverse-on-surface": "#283044",
+        "outline-variant": "#434655",
+        "surface-variant": "#2d3449",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-secondary-fixed-variant": "#3a485b",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-error": "#690005",
+        "surface-container-low": "#131b2e",
+        "error-container": "#93000a",
+        "on-tertiary": "#581e00",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-primary": "#002a78",
+        "on-background": "#dae2fd",
+        "inverse-surface": "#dae2fd",
+        "primary-container": "#2563eb",
+        "primary": "#b4c5ff",
+        "secondary-fixed-dim": "#b9c7df",
+        "on-primary-container": "#eeefff",
+        "surface-container": "#171f33",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#2d3449",
+        "on-error-container": "#ffdad6",
+        "inverse-primary": "#0053db",
+        "on-surface": "#dae2fd",
+        "primary-fixed": "#dbe1ff",
+        "tertiary": "#ffb596",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-fixed": "#360f00",
+        "surface-tint": "#b4c5ff",
+        "error": "#ffb4ab",
+        "surface-container-lowest": "#060e20",
+        "on-secondary-fixed": "#0d1c2e",
+        "surface-bright": "#31394d",
+        "tertiary-fixed": "#ffdbcd",
+        "surface": "#0b1326",
+        "outline": "#8d90a0",
+        "surface-container-high": "#222a3d",
+        "secondary-fixed": "#d5e3fc",
+        "tertiary-container": "#bc4800",
+        "primary-fixed-dim": "#b4c5ff",
+        "surface-dim": "#0b1326",
+        "on-primary-fixed": "#00174b",
+        "on-secondary": "#233144",
+        "background": "#0b1326",
+        "on-tertiary-container": "#ffede6",
+        "on-surface-variant": "#c3c6d7",
+        "secondary-container": "#3c4a5e"
+      },
+      "fonts": [
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 12,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "icon": "logout",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "icon": "history",
+          "action": "navigate",
+          "route": "/history",
+          "expectedBehavior": "navigate:/history"
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Close Profile Panel",
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Sign Out",
+          "icon": "logout",
+          "action": "navigate",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "input",
+          "label": "Search...",
+          "type": "text",
+          "placeholder": "Search...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "User Profile"
+    },
+    "37f2cdc25071443eabdb1b5abe269f75": {
+      "screenId": "37f2cdc25071443eabdb1b5abe269f75",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "aside",
+          "layout": "flex-col",
+          "classes": [
+            "fixed",
+            "h-full",
+            "w-[280px]",
+            "left-0",
+            "top-0",
+            "bg-surface",
+            "border-r",
+            "border-outline-variant",
+            "flex",
+            "flex-col"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "top-0",
+            "right-0",
+            "w-[calc(100%-280px)]",
+            "z-40",
+            "bg-surface",
+            "border-b",
+            "border-outline-variant",
+            "flex",
+            "items-center"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "main",
+          "layout": "relative",
+          "classes": [
+            "ml-[280px]",
+            "mt-[64px]",
+            "w-[calc(100%-280px)]",
+            "h-[calc(100vh-64px)]",
+            "relative",
+            "bg-background"
+          ],
+          "childCount": 9
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "w-10",
+            "h-10",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center",
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "focus-within:ring-2",
+            "focus-within:ring-primary",
+            "focus:outline-none",
+            "bg-surface-container-low",
+            "hover:bg-surface-container-high",
+            "border",
+            "border-outline-variant"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "classes": [
+            "w-10",
+            "h-10",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center",
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "focus-within:ring-2",
+            "focus-within:ring-primary",
+            "focus:outline-none",
+            "bg-surface-container-low",
+            "hover:bg-surface-container-high",
+            "border",
+            "border-outline-variant"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/history",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "classes": [
+            "px-md",
+            "py-sm",
+            "bg-primary-container",
+            "text-on-primary-container",
+            "rounded-lg",
+            "font-label-sm",
+            "text-label-sm",
+            "hover:bg-primary-fixed",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "flex",
+            "items-center",
+            "gap-sm"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Reset Local Data",
+          "classes": [
+            "flex-1",
+            "py-sm",
+            "px-lg",
+            "rounded-lg",
+            "border-2",
+            "border-outline-variant",
+            "text-error",
+            "hover:border-error",
+            "hover:bg-error-container/20",
+            "font-label-sm",
+            "text-label-sm",
+            "transition-all",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-error",
+            "focus:ring-offset-2",
+            "focus:ring-offset-surface-container-high",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-sm"
+          ],
+          "icon": "delete_sweep",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "Retry Sync",
+          "classes": [
+            "flex-1",
+            "py-sm",
+            "px-lg",
+            "rounded-lg",
+            "bg-primary-container",
+            "text-on-primary-container",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "font-label-sm",
+            "text-label-sm",
+            "transition-all",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-surface-container-high",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-sm",
+            "shadow-sm"
+          ],
+          "icon": "cloud_sync",
+          "action": "retry",
+          "expectedBehavior": "retry the failed action and show loading/error feedback"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md",
+            "font-semibold"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "view_kanban",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "analytics",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "View technical details",
+          "href": "#",
+          "classes": [
+            "mt-lg",
+            "font-body-md",
+            "text-body-md",
+            "text-primary",
+            "hover:text-primary-fixed",
+            "underline",
+            "underline-offset-4",
+            "opacity-80",
+            "hover:opacity-100",
+            "transition-opacity"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "eco",
+        "dashboard",
+        "view_kanban",
+        "analytics",
+        "settings",
+        "help",
+        "logout",
+        "notifications",
+        "history",
+        "add",
+        "warning",
+        "delete_sweep",
+        "cloud_sync"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBcRWorqm3F3fWXt-2dagvsqFgkxuu69E30wAyWgG3TmZE7S1deUAhhr4U5rRt5aF-y1_7emQHKT8PCTeuNujpNuRp4IwYSOt77PMD0AuBIPv3rqXzvlrgYZdA-yUml3c95rs6zVIKxcLJdipiYm0",
+          "alt": "User Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "inverse-on-surface": "#283044",
+        "outline-variant": "#434655",
+        "surface-variant": "#2d3449",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-secondary-fixed-variant": "#3a485b",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-error": "#690005",
+        "surface-container-low": "#131b2e",
+        "error-container": "#93000a",
+        "on-tertiary": "#581e00",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-primary": "#002a78",
+        "on-background": "#dae2fd",
+        "inverse-surface": "#dae2fd",
+        "primary-container": "#2563eb",
+        "primary": "#b4c5ff",
+        "secondary-fixed-dim": "#b9c7df",
+        "on-primary-container": "#eeefff",
+        "surface-container": "#171f33",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#2d3449",
+        "on-error-container": "#ffdad6",
+        "inverse-primary": "#0053db",
+        "on-surface": "#dae2fd",
+        "primary-fixed": "#dbe1ff",
+        "tertiary": "#ffb596",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-fixed": "#360f00",
+        "surface-tint": "#b4c5ff",
+        "error": "#ffb4ab",
+        "surface-container-lowest": "#060e20",
+        "on-secondary-fixed": "#0d1c2e",
+        "surface-bright": "#31394d",
+        "tertiary-fixed": "#ffdbcd",
+        "surface": "#0b1326",
+        "outline": "#8d90a0",
+        "surface-container-high": "#222a3d",
+        "secondary-fixed": "#d5e3fc",
+        "tertiary-container": "#bc4800",
+        "primary-fixed-dim": "#b4c5ff",
+        "surface-dim": "#0b1326",
+        "on-primary-fixed": "#00174b",
+        "on-secondary": "#233144",
+        "background": "#0b1326",
+        "on-tertiary-container": "#ffede6",
+        "on-surface-variant": "#c3c6d7",
+        "secondary-container": "#3c4a5e"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter"
+      ],
+      "layoutHints": {
+        "gridCols": 12,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "icon": "logout",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "View technical details",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "icon": "history",
+          "action": "navigate",
+          "route": "/history",
+          "expectedBehavior": "navigate:/history"
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Reset Local Data",
+          "icon": "delete_sweep",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "Retry Sync",
+          "icon": "cloud_sync",
+          "action": "retry",
+          "expectedBehavior": "retry the failed action and show loading/error feedback"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Connection Error"
+    },
+    "439c63cbaa894420ae08c3c0e84e1877": {
+      "screenId": "439c63cbaa894420ae08c3c0e84e1877",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "aside",
+          "layout": "absolute",
+          "classes": [
+            "fixed",
+            "h-full",
+            "w-[280px]",
+            "left-0",
+            "top-0",
+            "border-r",
+            "border-outline-variant",
+            "dark:border-outline-variant",
+            "bg-surface",
+            "dark:bg-surface"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "header",
+          "layout": "absolute",
+          "classes": [
+            "fixed",
+            "top-0",
+            "right-0",
+            "w-[calc(100%-280px)]",
+            "z-40",
+            "border-b",
+            "border-outline-variant",
+            "dark:border-outline-variant",
+            "bg-surface",
+            "dark:bg-surface"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-1",
+            "mt-16",
+            "p-lg",
+            "overflow-y-auto",
+            "bg-surface-container-lowest"
+          ],
+          "childCount": 20
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "p-sm",
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "rounded-full",
+            "hover:bg-surface-container-highest"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "classes": [
+            "p-sm",
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "rounded-full",
+            "hover:bg-surface-container-highest"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/history",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "classes": [
+            "bg-primary-container",
+            "text-on-primary-container",
+            "font-label-sm",
+            "text-label-sm",
+            "px-md",
+            "py-sm",
+            "rounded-lg",
+            "hover:bg-primary",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Export",
+          "classes": [
+            "bg-surface-container",
+            "text-on-surface",
+            "border",
+            "border-outline-variant",
+            "px-md",
+            "py-sm",
+            "rounded-lg",
+            "font-label-sm",
+            "text-label-sm",
+            "hover:bg-surface-container-highest",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "All Leads",
+          "classes": [
+            "bg-primary-container",
+            "text-on-primary-container",
+            "border",
+            "border-primary",
+            "px-md",
+            "py-xs",
+            "rounded-full",
+            "font-label-sm",
+            "text-label-sm",
+            "flex",
+            "items-center",
+            "gap-xs",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "New",
+          "classes": [
+            "bg-surface-container-high",
+            "text-on-surface",
+            "border",
+            "border-outline-variant",
+            "px-md",
+            "py-xs",
+            "rounded-full",
+            "font-label-sm",
+            "text-label-sm",
+            "hover:bg-surface-container-highest",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Contacted",
+          "classes": [
+            "bg-surface-container-high",
+            "text-on-surface",
+            "border",
+            "border-outline-variant",
+            "px-md",
+            "py-xs",
+            "rounded-full",
+            "font-label-sm",
+            "text-label-sm",
+            "hover:bg-surface-container-highest",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Negotiating",
+          "classes": [
+            "bg-surface-container-high",
+            "text-on-surface",
+            "border",
+            "border-outline-variant",
+            "px-md",
+            "py-xs",
+            "rounded-full",
+            "font-label-sm",
+            "text-label-sm",
+            "hover:bg-surface-container-highest",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "edit",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "p-xs"
+          ],
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "delete",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-error",
+            "p-xs"
+          ],
+          "icon": "delete",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "chevron_left",
+          "classes": [
+            "p-xs",
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "disabled:opacity-50"
+          ],
+          "icon": "chevron_left",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "chevron_right",
+          "classes": [
+            "p-xs",
+            "text-on-surface-variant",
+            "hover:text-primary"
+          ],
+          "icon": "chevron_right",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search leads...",
+          "placeholder": "Search leads...",
+          "name": "",
+          "classes": [
+            "w-64",
+            "bg-transparent",
+            "border-none",
+            "text-on-surface",
+            "py-sm",
+            "pl-xl",
+            "pr-sm",
+            "font-body-md",
+            "text-body-md",
+            "focus:ring-0",
+            "placeholder:text-on-surface-variant"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "view_kanban",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "analytics",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "spa",
+        "dashboard",
+        "view_kanban",
+        "analytics",
+        "settings",
+        "help",
+        "logout",
+        "search",
+        "notifications",
+        "history",
+        "add",
+        "download",
+        "edit",
+        "delete",
+        "chevron_left",
+        "chevron_right"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuB1VIbnni3SkkzPZKSknDoj3VUZ7L18-Dq0Z3p2Pjmqjj7MgNPluWDqGNUT2im3ag3E63cjptAkjSlwJkIcHWpYOtGJgrt8p_bWVYSr6sm71Blbkm1fGe33zjfktqkW3FAtUNO37sOCRMfDgGZx1w",
+          "alt": "User Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "inverse-on-surface": "#283044",
+        "outline-variant": "#434655",
+        "surface-variant": "#2d3449",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-secondary-fixed-variant": "#3a485b",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-error": "#690005",
+        "surface-container-low": "#131b2e",
+        "error-container": "#93000a",
+        "on-tertiary": "#581e00",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-primary": "#002a78",
+        "on-background": "#dae2fd",
+        "inverse-surface": "#dae2fd",
+        "primary-container": "#2563eb",
+        "primary": "#b4c5ff",
+        "secondary-fixed-dim": "#b9c7df",
+        "on-primary-container": "#eeefff",
+        "surface-container": "#171f33",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#2d3449",
+        "on-error-container": "#ffdad6",
+        "inverse-primary": "#0053db",
+        "on-surface": "#dae2fd",
+        "primary-fixed": "#dbe1ff",
+        "tertiary": "#ffb596",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-fixed": "#360f00",
+        "surface-tint": "#b4c5ff",
+        "error": "#ffb4ab",
+        "surface-container-lowest": "#060e20",
+        "on-secondary-fixed": "#0d1c2e",
+        "surface-bright": "#31394d",
+        "tertiary-fixed": "#ffdbcd",
+        "surface": "#0b1326",
+        "outline": "#8d90a0",
+        "surface-container-high": "#222a3d",
+        "secondary-fixed": "#d5e3fc",
+        "tertiary-container": "#bc4800",
+        "primary-fixed-dim": "#b4c5ff",
+        "surface-dim": "#0b1326",
+        "on-primary-fixed": "#00174b",
+        "on-secondary": "#233144",
+        "background": "#0b1326",
+        "on-tertiary-container": "#ffede6",
+        "on-surface-variant": "#c3c6d7",
+        "secondary-container": "#3c4a5e"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter"
+      ],
+      "layoutHints": {
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "icon": "logout",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "icon": "history",
+          "action": "navigate",
+          "route": "/history",
+          "expectedBehavior": "navigate:/history"
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Export",
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "All Leads",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "New",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Contacted",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Negotiating",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "edit",
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "delete",
+          "icon": "delete",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "button",
+          "label": "chevron_left",
+          "icon": "chevron_left",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "chevron_right",
+          "icon": "chevron_right",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search leads...",
+          "type": "text",
+          "placeholder": "Search leads...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Leads Dashboard"
+    },
+    "85b22e5a5a5744d1ae78e23856cc415f": {
+      "screenId": "85b22e5a5a5744d1ae78e23856cc415f",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "aside",
+          "layout": "flex-col",
+          "classes": [
+            "fixed",
+            "h-full",
+            "w-[280px]",
+            "left-0",
+            "top-0",
+            "bg-surface",
+            "border-r",
+            "border-outline-variant",
+            "flex",
+            "flex-col"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "top-0",
+            "right-0",
+            "w-[calc(100%-280px)]",
+            "z-40",
+            "bg-surface",
+            "border-b",
+            "border-outline-variant",
+            "flex",
+            "items-center"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "ml-[280px]",
+            "mt-[64px]",
+            "p-xl",
+            "h-[calc(100vh-64px)]",
+            "w-[calc(100vw-280px)]",
+            "overflow-y-auto",
+            "bg-background",
+            "flex",
+            "flex-col",
+            "items-center"
+          ],
+          "childCount": 25
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/history",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "classes": [
+            "bg-[#2563EB]",
+            "text-white",
+            "px-md",
+            "py-sm",
+            "rounded-lg",
+            "font-label-sm",
+            "text-label-sm",
+            "hover:brightness-110",
+            "transition-all",
+            "flex",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Clear Cache",
+          "classes": [
+            "shrink-0",
+            "border",
+            "border-error",
+            "text-error",
+            "hover:bg-error-container",
+            "hover:text-on-error-container",
+            "px-md",
+            "py-sm",
+            "rounded-lg",
+            "font-label-sm",
+            "text-label-sm",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-xs",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-error",
+            "focus:ring-offset-2",
+            "focus:ring-offset-surface"
+          ],
+          "icon": "delete",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search operations...",
+          "placeholder": "Search operations...",
+          "name": "",
+          "classes": [
+            "bg-transparent",
+            "border-none",
+            "focus:ring-0",
+            "text-body-md",
+            "text-on-surface",
+            "w-full",
+            "placeholder-on-surface-variant",
+            "px-0",
+            "py-xs",
+            "outline-none"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "select",
+          "label": "select",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "appearance-none",
+            "bg-surface-container",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "font-body-md",
+            "text-body-md",
+            "rounded-lg",
+            "pl-md",
+            "pr-[36px]",
+            "py-sm",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:border-transparent",
+            "min-w-[140px]",
+            "cursor-pointer"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "checkbox",
+          "label": "checkbox",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "sr-only",
+            "peer"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined",
+            "text-[20px]"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined",
+            "text-[20px]"
+          ],
+          "icon": "view_kanban",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined",
+            "text-[20px]"
+          ],
+          "icon": "analytics",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined",
+            "text-[20px]"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined",
+            "text-[20px]"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined",
+            "text-[20px]"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "view_kanban",
+        "analytics",
+        "settings",
+        "help",
+        "logout",
+        "search",
+        "notifications",
+        "history",
+        "add",
+        "tune",
+        "expand_more",
+        "notifications_active",
+        "database",
+        "delete"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuBGibaStbRbm4XHeM0Az6J2iA730c-DmXPSRhFSsxccZA7kjq81fQ8p8wu0WMpmc8bNZ1pwxYLklUgEl62UrBiW7B8dsMaQCSrML6aL6RZZS6uE9V0QOKrLspuzU8_xOOaN-rzGqbrJUQHIGAcMk-",
+          "alt": "User Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "inverse-on-surface": "#283044",
+        "outline-variant": "#434655",
+        "surface-variant": "#2d3449",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-secondary-fixed-variant": "#3a485b",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-error": "#690005",
+        "surface-container-low": "#131b2e",
+        "error-container": "#93000a",
+        "on-tertiary": "#581e00",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-primary": "#002a78",
+        "on-background": "#dae2fd",
+        "inverse-surface": "#dae2fd",
+        "primary-container": "#2563eb",
+        "primary": "#b4c5ff",
+        "secondary-fixed-dim": "#b9c7df",
+        "on-primary-container": "#eeefff",
+        "surface-container": "#171f33",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#2d3449",
+        "on-error-container": "#ffdad6",
+        "inverse-primary": "#0053db",
+        "on-surface": "#dae2fd",
+        "primary-fixed": "#dbe1ff",
+        "tertiary": "#ffb596",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-fixed": "#360f00",
+        "surface-tint": "#b4c5ff",
+        "error": "#ffb4ab",
+        "surface-container-lowest": "#060e20",
+        "on-secondary-fixed": "#0d1c2e",
+        "surface-bright": "#31394d",
+        "tertiary-fixed": "#ffdbcd",
+        "surface": "#0b1326",
+        "outline": "#8d90a0",
+        "surface-container-high": "#222a3d",
+        "secondary-fixed": "#d5e3fc",
+        "tertiary-container": "#bc4800",
+        "primary-fixed-dim": "#b4c5ff",
+        "surface-dim": "#0b1326",
+        "on-primary-fixed": "#00174b",
+        "on-secondary": "#233144",
+        "background": "#0b1326",
+        "on-tertiary-container": "#ffede6",
+        "on-surface-variant": "#c3c6d7",
+        "secondary-container": "#3c4a5e"
+      },
+      "fonts": [
+        "Inter",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "icon": "logout",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "icon": "history",
+          "action": "navigate",
+          "route": "/history",
+          "expectedBehavior": "navigate:/history"
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Clear Cache",
+          "icon": "delete",
+          "action": "destructive",
+          "expectedBehavior": "perform destructive action with visible feedback or confirmation"
+        },
+        {
+          "kind": "input",
+          "label": "Search operations...",
+          "type": "text",
+          "placeholder": "Search operations...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "select",
+          "type": "select",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "checkbox",
+          "type": "checkbox",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "System Settings"
+    },
+    "bc7ef95fd3354cc6b3c0625c43ea7438": {
+      "screenId": "bc7ef95fd3354cc6b3c0625c43ea7438",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "absolute",
+          "classes": [
+            "fixed",
+            "h-full",
+            "w-[280px]",
+            "left-0",
+            "top-0",
+            "bg-surface",
+            "dark:bg-surface",
+            "border-r",
+            "border-outline-variant",
+            "dark:border-outline-variant"
+          ],
+          "childCount": 7
+        },
+        {
+          "tag": "header",
+          "layout": "absolute",
+          "classes": [
+            "fixed",
+            "top-0",
+            "right-0",
+            "w-[calc(100%-280px)]",
+            "z-40",
+            "bg-surface",
+            "dark:bg-surface",
+            "border-b",
+            "border-outline-variant",
+            "dark:border-outline-variant"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "pt-[80px]",
+            "pb-lg",
+            "px-lg",
+            "flex-grow",
+            "overflow-x-auto",
+            "overflow-y-hidden",
+            "no-scrollbar"
+          ],
+          "childCount": 47
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "p-sm",
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:text-primary",
+            "dark:hover:text-primary-fixed-dim",
+            "transition-colors",
+            "rounded-full",
+            "hover:bg-surface-container-highest",
+            "focus:outline-none",
+            "focus-within:ring-2",
+            "focus-within:ring-primary"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "classes": [
+            "p-sm",
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:text-primary",
+            "dark:hover:text-primary-fixed-dim",
+            "transition-colors",
+            "rounded-full",
+            "hover:bg-surface-container-highest",
+            "focus:outline-none",
+            "focus-within:ring-2",
+            "focus-within:ring-primary"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/history",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "classes": [
+            "ml-sm",
+            "px-md",
+            "py-sm",
+            "bg-[#2563EB]",
+            "hover:bg-inverse-primary",
+            "text-white",
+            "font-label-sm",
+            "text-label-sm",
+            "rounded-lg",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-surface"
+          ],
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Greenhouse Ops v2.4.0",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "view_kanban",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "analytics",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "view_kanban",
+        "analytics",
+        "settings",
+        "help",
+        "logout",
+        "notifications",
+        "history",
+        "drag_indicator"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAAlpg_lcXAsXyM2-YOoBY1bdRRQlf8ZfoJvN2jr6cxADNJ3KZNZ5kALqilSeO5VbnP9XbIN12DpIW41X0YBuEW-3ghmIp6kDgcy9izbz3Lg_oCFm_8r_B-0Othh3M7sWRrVztUk6duYdaPO9c1Ox",
+          "alt": "User Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "inverse-on-surface": "#283044",
+        "outline-variant": "#434655",
+        "surface-variant": "#2d3449",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-secondary-fixed-variant": "#3a485b",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-error": "#690005",
+        "surface-container-low": "#131b2e",
+        "error-container": "#93000a",
+        "on-tertiary": "#581e00",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-primary": "#002a78",
+        "on-background": "#dae2fd",
+        "inverse-surface": "#dae2fd",
+        "primary-container": "#2563eb",
+        "primary": "#b4c5ff",
+        "secondary-fixed-dim": "#b9c7df",
+        "on-primary-container": "#eeefff",
+        "surface-container": "#171f33",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#2d3449",
+        "on-error-container": "#ffdad6",
+        "inverse-primary": "#0053db",
+        "on-surface": "#dae2fd",
+        "primary-fixed": "#dbe1ff",
+        "tertiary": "#ffb596",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-fixed": "#360f00",
+        "surface-tint": "#b4c5ff",
+        "error": "#ffb4ab",
+        "surface-container-lowest": "#060e20",
+        "on-secondary-fixed": "#0d1c2e",
+        "surface-bright": "#31394d",
+        "tertiary-fixed": "#ffdbcd",
+        "surface": "#0b1326",
+        "outline": "#8d90a0",
+        "surface-container-high": "#222a3d",
+        "secondary-fixed": "#d5e3fc",
+        "tertiary-container": "#bc4800",
+        "primary-fixed-dim": "#b4c5ff",
+        "surface-dim": "#0b1326",
+        "on-primary-fixed": "#00174b",
+        "on-secondary": "#233144",
+        "background": "#0b1326",
+        "on-tertiary-container": "#ffede6",
+        "on-surface-variant": "#c3c6d7",
+        "secondary-container": "#3c4a5e"
+      },
+      "fonts": [
+        "Inter",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "icon": "logout",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "icon": "history",
+          "action": "navigate",
+          "route": "/history",
+          "expectedBehavior": "navigate:/history"
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Greenhouse Ops v2.4.0",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "Greenhouse Ops v2.4.0",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "icon": "logout",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Sales Pipeline"
+    },
+    "dbe365d7d2e64c87bf63bc98dc83e8c5": {
+      "screenId": "dbe365d7d2e64c87bf63bc98dc83e8c5",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "top-0",
+            "right-0",
+            "w-[calc(100%-280px)]",
+            "z-40",
+            "border-b",
+            "border-outline-variant",
+            "bg-surface",
+            "flex",
+            "items-center"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "aside",
+          "layout": "flex-col",
+          "classes": [
+            "fixed",
+            "h-full",
+            "w-[280px]",
+            "left-0",
+            "top-0",
+            "border-r",
+            "border-outline-variant",
+            "bg-surface",
+            "flex",
+            "flex-col"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "main",
+          "layout": "block",
+          "classes": [
+            "ml-[280px]",
+            "mt-16",
+            "p-lg",
+            "h-[calc(100vh-64px)]",
+            "overflow-y-auto",
+            "bg-surface-container-lowest"
+          ],
+          "childCount": 97
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "p-sm",
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "rounded-lg"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "classes": [
+            "p-sm",
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "rounded-lg"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/history",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "classes": [
+            "bg-primary-container",
+            "text-on-primary-container",
+            "px-md",
+            "py-sm",
+            "rounded-lg",
+            "hover:bg-inverse-primary",
+            "transition-colors",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary",
+            "focus:ring-offset-2",
+            "focus:ring-offset-surface",
+            "font-label-sm"
+          ],
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Log Out",
+          "classes": [
+            "w-full",
+            "flex",
+            "items-center",
+            "gap-md",
+            "px-md",
+            "py-sm",
+            "text-on-surface-variant",
+            "hover:bg-surface-container-highest",
+            "transition-colors",
+            "scale-98",
+            "active:scale-95",
+            "rounded-lg"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/logout",
+          "expectedRoute": "/logout",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "Last 30 Days",
+          "classes": [
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "px-md",
+            "py-sm",
+            "rounded-lg",
+            "hover:bg-surface-container-highest",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-sm"
+          ],
+          "icon": "calendar_today",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Export",
+          "classes": [
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "px-md",
+            "py-sm",
+            "rounded-lg",
+            "hover:bg-surface-container-highest",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-sm"
+          ],
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "more_horiz",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary"
+          ],
+          "icon": "more_horiz",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "filter_list",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary"
+          ],
+          "icon": "filter_list",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "View All",
+          "classes": [
+            "text-primary",
+            "hover:text-inverse-primary",
+            "text-sm",
+            "font-semibold",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search...",
+          "placeholder": "Search...",
+          "name": "",
+          "classes": [
+            "bg-surface-container-low",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "rounded-lg",
+            "pl-xl",
+            "pr-sm",
+            "py-sm",
+            "focus:outline-none",
+            "w-64"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "view_kanban",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md",
+            "font-bold"
+          ],
+          "icon": "analytics",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "href": "#",
+          "classes": [
+            "font-body-md",
+            "text-body-md"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "search",
+        "notifications",
+        "history",
+        "dashboard",
+        "view_kanban",
+        "analytics",
+        "settings",
+        "help",
+        "logout",
+        "calendar_today",
+        "download",
+        "group",
+        "trending_up",
+        "percent",
+        "payments",
+        "cancel",
+        "trending_down",
+        "more_horiz",
+        "filter_list",
+        "trending_flat"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCXmImwQYU_JDFlLqOGTz8zcYUbCuS8i9VsgpqCjQCOCYZYDRpw0UW7hd2Linrv_nS8fWOL8AQvS1YRZuG0vRP8xLd_2qdu8fqrKIQB409VPpRkWNTOd6Cjqb54--Mx9UsldMtCSwaGQQIgpbJvhl",
+          "alt": "User Profile"
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCq4j7kt2o9GDWfmy3gjWvhbuc3o-ac5j98wt3xohbDkx6w63EgCRk649phJjpZVu8oXhap_nTb3IOOWq8VYtaZetzcxQIdK3_u9GJEHMTsAoqwMHP-74xqDZwIaB2nK1LzpsZ4JFpxJ3WoqqN5JF",
+          "alt": "Greenhouse Logo"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "inverse-on-surface": "#283044",
+        "outline-variant": "#434655",
+        "surface-variant": "#2d3449",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-secondary-fixed-variant": "#3a485b",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-error": "#690005",
+        "surface-container-low": "#131b2e",
+        "error-container": "#93000a",
+        "on-tertiary": "#581e00",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-primary": "#002a78",
+        "on-background": "#dae2fd",
+        "inverse-surface": "#dae2fd",
+        "primary-container": "#2563eb",
+        "primary": "#b4c5ff",
+        "secondary-fixed-dim": "#b9c7df",
+        "on-primary-container": "#eeefff",
+        "surface-container": "#171f33",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#2d3449",
+        "on-error-container": "#ffdad6",
+        "inverse-primary": "#0053db",
+        "on-surface": "#dae2fd",
+        "primary-fixed": "#dbe1ff",
+        "tertiary": "#ffb596",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-fixed": "#360f00",
+        "surface-tint": "#b4c5ff",
+        "error": "#ffb4ab",
+        "surface-container-lowest": "#060e20",
+        "on-secondary-fixed": "#0d1c2e",
+        "surface-bright": "#31394d",
+        "tertiary-fixed": "#ffdbcd",
+        "surface": "#0b1326",
+        "outline": "#8d90a0",
+        "surface-container-high": "#222a3d",
+        "secondary-fixed": "#d5e3fc",
+        "tertiary-container": "#bc4800",
+        "primary-fixed-dim": "#b4c5ff",
+        "surface-dim": "#0b1326",
+        "on-primary-fixed": "#00174b",
+        "on-secondary": "#233144",
+        "background": "#0b1326",
+        "on-tertiary-container": "#ffede6",
+        "on-surface-variant": "#c3c6d7",
+        "secondary-container": "#3c4a5e"
+      },
+      "fonts": [
+        "Inter",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 4,
+        "flexDirection": "col",
+        "gap": "2"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "icon": "history",
+          "action": "navigate",
+          "route": "/history",
+          "expectedBehavior": "navigate:/history"
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Log Out",
+          "icon": "logout",
+          "action": "navigate",
+          "route": "/logout",
+          "expectedBehavior": "navigate:/logout"
+        },
+        {
+          "kind": "button",
+          "label": "Last 30 Days",
+          "icon": "calendar_today",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Export",
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "more_horiz",
+          "icon": "more_horiz",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "filter_list",
+          "icon": "filter_list",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "View All",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search...",
+          "type": "text",
+          "placeholder": "Search...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Business Insights"
+    },
+    "f3d6f93466a741c488ae8e2b8ab2cb6c": {
+      "screenId": "f3d6f93466a741c488ae8e2b8ab2cb6c",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "aside",
+          "layout": "absolute",
+          "classes": [
+            "bg-surface",
+            "dark:bg-surface",
+            "fixed",
+            "h-full",
+            "w-[280px]",
+            "left-0",
+            "top-0",
+            "border-r",
+            "border-outline-variant",
+            "dark:border-outline-variant"
+          ],
+          "childCount": 4
+        },
+        {
+          "tag": "header",
+          "layout": "absolute",
+          "classes": [
+            "bg-surface",
+            "dark:bg-surface",
+            "fixed",
+            "top-0",
+            "right-0",
+            "w-[calc(100%-280px)]",
+            "z-40",
+            "border-b",
+            "border-outline-variant",
+            "dark:border-outline-variant"
+          ],
+          "childCount": 5
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "ml-[280px]",
+            "mt-16",
+            "h-[calc(100vh-64px)]",
+            "p-lg",
+            "overflow-y-auto",
+            "bg-background",
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center"
+          ],
+          "childCount": 4
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "notifications",
+          "classes": [
+            "p-sm",
+            "rounded-full",
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:bg-surface-container-highest",
+            "transition-colors",
+            "hover:text-primary",
+            "dark:hover:text-primary-fixed-dim"
+          ],
+          "icon": "notifications",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/notifications",
+          "expectedRoute": "/notifications",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "classes": [
+            "p-sm",
+            "rounded-full",
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:bg-surface-container-highest",
+            "transition-colors",
+            "hover:text-primary",
+            "dark:hover:text-primary-fixed-dim"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/history",
+          "expectedRoute": "/history",
+          "routeInferred": true
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "classes": [
+            "ml-sm",
+            "bg-primary-container",
+            "text-on-primary-container",
+            "hover:bg-inverse-primary",
+            "transition-colors",
+            "px-md",
+            "py-sm",
+            "rounded-lg",
+            "font-label-sm",
+            "text-label-sm",
+            "whitespace-nowrap"
+          ],
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Create Your First Lead",
+          "classes": [
+            "bg-primary-container",
+            "text-on-primary-container",
+            "hover:bg-inverse-primary",
+            "transition-colors",
+            "px-lg",
+            "py-[10px]",
+            "rounded-lg",
+            "font-label-sm",
+            "text-label-sm",
+            "flex",
+            "items-center",
+            "gap-sm"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Import CSV",
+          "classes": [
+            "bg-transparent",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "hover:bg-surface-container-highest",
+            "hover:text-primary",
+            "transition-colors",
+            "px-lg",
+            "py-[10px]",
+            "rounded-lg",
+            "font-label-sm",
+            "text-label-sm",
+            "flex",
+            "items-center",
+            "gap-sm"
+          ],
+          "icon": "upload_file",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search...",
+          "placeholder": "Search...",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-highest",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "rounded-lg",
+            "pl-xl",
+            "pr-md",
+            "py-sm",
+            "font-body-md",
+            "text-body-md",
+            "placeholder-on-surface-variant",
+            "focus:outline-none",
+            "focus:border-primary"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "view_kanban",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "analytics",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "href": "#",
+          "classes": [
+            "material-symbols-outlined"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "view_kanban",
+        "analytics",
+        "settings",
+        "help",
+        "logout",
+        "search",
+        "notifications",
+        "history",
+        "person_add",
+        "add",
+        "upload_file"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAExzM3KMFo0R-Wk56zat2ccB0AzZ2YsUQAgHpML7rjjTyftovDpMGe7G7OtU908fXa2eHNDPTWCD_97RI0vvgsLteO9bbI8HHdcze317ZKInEk4fQiCDJ4BSg8psVXfQIUxdWzxSQirbl2Zhf5uA",
+          "alt": "Greenhouse Logo"
+        },
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAIxUEAQTSAkad1y28IlOEsU2wPwVEkZBs-yrs_FuhjS91cxA3AEYoJ1PgRqFwiF2hBsNgnnQp8gbzIVDFU5Lr903a_IA5U3e_U6pESObGCwffwRyAhrikmH8g0BkHVr5gZbd9A6cJKNQBpLS3FRk",
+          "alt": "User Profile"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "inverse-on-surface": "#283044",
+        "outline-variant": "#434655",
+        "surface-variant": "#2d3449",
+        "on-tertiary-fixed-variant": "#7d2d00",
+        "on-secondary-fixed-variant": "#3a485b",
+        "on-primary-fixed-variant": "#003ea8",
+        "on-error": "#690005",
+        "surface-container-low": "#131b2e",
+        "error-container": "#93000a",
+        "on-tertiary": "#581e00",
+        "tertiary-fixed-dim": "#ffb596",
+        "on-primary": "#002a78",
+        "on-background": "#dae2fd",
+        "inverse-surface": "#dae2fd",
+        "primary-container": "#2563eb",
+        "primary": "#b4c5ff",
+        "secondary-fixed-dim": "#b9c7df",
+        "on-primary-container": "#eeefff",
+        "surface-container": "#171f33",
+        "secondary": "#b9c7df",
+        "surface-container-highest": "#2d3449",
+        "on-error-container": "#ffdad6",
+        "inverse-primary": "#0053db",
+        "on-surface": "#dae2fd",
+        "primary-fixed": "#dbe1ff",
+        "tertiary": "#ffb596",
+        "on-secondary-container": "#abb9d1",
+        "on-tertiary-fixed": "#360f00",
+        "surface-tint": "#b4c5ff",
+        "error": "#ffb4ab",
+        "surface-container-lowest": "#060e20",
+        "on-secondary-fixed": "#0d1c2e",
+        "surface-bright": "#31394d",
+        "tertiary-fixed": "#ffdbcd",
+        "surface": "#0b1326",
+        "outline": "#8d90a0",
+        "surface-container-high": "#222a3d",
+        "secondary-fixed": "#d5e3fc",
+        "tertiary-container": "#bc4800",
+        "primary-fixed-dim": "#b4c5ff",
+        "surface-dim": "#0b1326",
+        "on-primary-fixed": "#00174b",
+        "on-secondary": "#233144",
+        "background": "#0b1326",
+        "on-tertiary-container": "#ffede6",
+        "on-surface-variant": "#c3c6d7",
+        "secondary-container": "#3c4a5e"
+      },
+      "fonts": [
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Log Out",
+          "icon": "logout",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "notifications",
+          "icon": "notifications",
+          "action": "navigate",
+          "route": "/notifications",
+          "expectedBehavior": "navigate:/notifications"
+        },
+        {
+          "kind": "button",
+          "label": "history",
+          "icon": "history",
+          "action": "navigate",
+          "route": "/history",
+          "expectedBehavior": "navigate:/history"
+        },
+        {
+          "kind": "button",
+          "label": "Create Lead",
+          "icon": null,
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Create Your First Lead",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Import CSV",
+          "icon": "upload_file",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search...",
+          "type": "text",
+          "placeholder": "Search...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "link",
+          "label": "Leads",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Pipeline",
+          "icon": "view_kanban",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "No Leads Yet"
+    }
+  }
+}

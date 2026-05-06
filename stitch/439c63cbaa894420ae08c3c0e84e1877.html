@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Leads Dashboard - Greenhouse Operations Console</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-on-surface": "#283044",
+                    "outline-variant": "#434655",
+                    "surface-variant": "#2d3449",
+                    "on-tertiary-fixed-variant": "#7d2d00",
+                    "on-secondary-fixed-variant": "#3a485b",
+                    "on-primary-fixed-variant": "#003ea8",
+                    "on-error": "#690005",
+                    "surface-container-low": "#131b2e",
+                    "error-container": "#93000a",
+                    "on-tertiary": "#581e00",
+                    "tertiary-fixed-dim": "#ffb596",
+                    "on-primary": "#002a78",
+                    "on-background": "#dae2fd",
+                    "inverse-surface": "#dae2fd",
+                    "primary-container": "#2563eb",
+                    "primary": "#b4c5ff",
+                    "secondary-fixed-dim": "#b9c7df",
+                    "on-primary-container": "#eeefff",
+                    "surface-container": "#171f33",
+                    "secondary": "#b9c7df",
+                    "surface-container-highest": "#2d3449",
+                    "on-error-container": "#ffdad6",
+                    "inverse-primary": "#0053db",
+                    "on-surface": "#dae2fd",
+                    "primary-fixed": "#dbe1ff",
+                    "tertiary": "#ffb596",
+                    "on-secondary-container": "#abb9d1",
+                    "on-tertiary-fixed": "#360f00",
+                    "surface-tint": "#b4c5ff",
+                    "error": "#ffb4ab",
+                    "surface-container-lowest": "#060e20",
+                    "on-secondary-fixed": "#0d1c2e",
+                    "surface-bright": "#31394d",
+                    "tertiary-fixed": "#ffdbcd",
+                    "surface": "#0b1326",
+                    "outline": "#8d90a0",
+                    "surface-container-high": "#222a3d",
+                    "secondary-fixed": "#d5e3fc",
+                    "tertiary-container": "#bc4800",
+                    "primary-fixed-dim": "#b4c5ff",
+                    "surface-dim": "#0b1326",
+                    "on-primary-fixed": "#00174b",
+                    "on-secondary": "#233144",
+                    "background": "#0b1326",
+                    "on-tertiary-container": "#ffede6",
+                    "on-surface-variant": "#c3c6d7",
+                    "secondary-container": "#3c4a5e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "lg": "24px",
+                    "xs": "4px",
+                    "margin": "24px",
+                    "xl": "48px",
+                    "base": "8px",
+                    "gutter": "16px",
+                    "sm": "8px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter", "sans-serif"],
+                    "display": ["Inter", "sans-serif"],
+                    "body-lg": ["Inter", "sans-serif"],
+                    "h1": ["Inter", "sans-serif"],
+                    "label-sm": ["Inter", "sans-serif"],
+                    "h2": ["Inter", "sans-serif"],
+                    "code": ["monospace"]
+            },
+            "fontSize": {
+                    "body-md": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "display": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "h1": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "h2": ["20px", {"lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "code": ["13px", {"lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex overflow-hidden">
+<!-- SideNavBar -->
+<aside class="fixed h-full w-[280px] left-0 top-0 border-r border-outline-variant dark:border-outline-variant bg-surface dark:bg-surface flex flex-col h-full p-md z-50">
+<div class="mb-xl flex items-center gap-sm px-sm">
+<span class="material-symbols-outlined text-[32px] text-primary dark:text-primary">spa</span>
+<div>
+<h1 class="font-h1 text-h1 text-primary dark:text-primary">Greenhouse Ops</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant">v2.4.0</p>
+</div>
+</div>
+<nav class="flex-1 flex flex-col gap-sm">
+<a class="flex items-center gap-md px-md py-sm bg-primary-container dark:bg-primary-container text-on-primary-container dark:text-on-primary-container rounded-lg scale-98 active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-body-md text-body-md">Leads</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-highest dark:hover:bg-surface-container-highest transition-colors scale-98 active:scale-95 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">view_kanban</span>
+<span class="font-body-md text-body-md">Pipeline</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-highest dark:hover:bg-surface-container-highest transition-colors scale-98 active:scale-95 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-body-md text-body-md">Insights</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-highest dark:hover:bg-surface-container-highest transition-colors scale-98 active:scale-95 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-md text-body-md">Settings</span>
+</a>
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-highest dark:hover:bg-surface-container-highest transition-colors scale-98 active:scale-95 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="font-body-md text-body-md">Support</span>
+</a>
+</nav>
+<div class="mt-auto">
+<a class="flex items-center gap-md px-md py-sm text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-highest dark:hover:bg-surface-container-highest transition-colors scale-98 active:scale-95 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-body-md text-body-md">Log Out</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="flex-1 ml-[280px] flex flex-col h-screen overflow-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 w-[calc(100%-280px)] z-40 border-b border-outline-variant dark:border-outline-variant bg-surface dark:bg-surface flex items-center justify-between px-lg h-16 w-full">
+<div class="flex-1 flex items-center gap-md">
+<h2 class="font-h2 text-h2 text-primary dark:text-primary-fixed-dim">Greenhouse Operations Console</h2>
+</div>
+<div class="flex items-center gap-lg">
+<div class="relative focus-within:ring-2 focus-within:ring-primary rounded-lg bg-[#0F172A] border border-outline-variant">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-64 bg-transparent border-none text-on-surface py-sm pl-xl pr-sm font-body-md text-body-md focus:ring-0 placeholder:text-on-surface-variant" placeholder="Search leads..." type="text"/>
+</div>
+<div class="flex items-center gap-sm">
+<button class="p-sm text-on-surface-variant hover:text-primary transition-colors rounded-full hover:bg-surface-container-highest">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-sm text-on-surface-variant hover:text-primary transition-colors rounded-full hover:bg-surface-container-highest">
+<span class="material-symbols-outlined">history</span>
+</button>
+</div>
+<button class="bg-primary-container text-on-primary-container font-label-sm text-label-sm px-md py-sm rounded-lg hover:bg-primary transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                    Create Lead
+                </button>
+<img alt="User Profile" class="w-8 h-8 rounded-full border border-outline-variant" data-alt="A professional headshot of a business person against a clean, modern gray background. High-key studio lighting with sharp focus. Professional corporate aesthetic suitable for a high-end enterprise application dashboard. Crisp, authoritative, and clean." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1VIbnni3SkkzPZKSknDoj3VUZ7L18-Dq0Z3p2Pjmqjj7MgNPluWDqGNUT2im3ag3E63cjptAkjSlwJkIcHWpYOtGJgrt8p_bWVYSr6sm71Blbkm1fGe33zjfktqkW3FAtUNO37sOCRMfDgGZx1welnDJDtEhmDUIEWCKp89vIDPUG_ajKlI-LpzM_-i-2ef2W7ixRu8R8TSrZFsQFa8hKaM0fqmCiFQdLKdB_9UNW0BQ1fZ7hb7E3eoT-rRLLcPvVVSJ0FlY3w9Nx"/>
+</div>
+</header>
+<!-- Main Workspace -->
+<main class="flex-1 mt-16 p-lg overflow-y-auto bg-surface-container-lowest">
+<div class="mb-lg flex flex-col gap-md">
+<div class="flex items-center justify-between">
+<h2 class="font-display text-display text-on-surface">Active Leads</h2>
+<div class="flex gap-sm">
+<button class="bg-surface-container text-on-surface border border-outline-variant px-md py-sm rounded-lg font-label-sm text-label-sm hover:bg-surface-container-highest transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">download</span>
+                            Export
+                        </button>
+</div>
+</div>
+<!-- Filter Chips -->
+<div class="flex items-center gap-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mr-sm">Filter by Status:</span>
+<button class="bg-primary-container text-on-primary-container border border-primary px-md py-xs rounded-full font-label-sm text-label-sm flex items-center gap-xs transition-colors">
+                        All Leads
+                    </button>
+<button class="bg-surface-container-high text-on-surface border border-outline-variant px-md py-xs rounded-full font-label-sm text-label-sm hover:bg-surface-container-highest transition-colors">
+                        New
+                    </button>
+<button class="bg-surface-container-high text-on-surface border border-outline-variant px-md py-xs rounded-full font-label-sm text-label-sm hover:bg-surface-container-highest transition-colors">
+                        Contacted
+                    </button>
+<button class="bg-surface-container-high text-on-surface border border-outline-variant px-md py-xs rounded-full font-label-sm text-label-sm hover:bg-surface-container-highest transition-colors">
+                        Negotiating
+                    </button>
+</div>
+</div>
+<!-- Data Table Card -->
+<div class="bg-surface border border-outline-variant rounded-xl overflow-hidden shadow-[0_4px_24px_rgba(0,0,0,0.2)]">
+<table class="w-full text-left border-collapse">
+<thead class="bg-surface-container border-b border-outline-variant">
+<tr>
+<th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Lead Name</th>
+<th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Company</th>
+<th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Source</th>
+<th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Value</th>
+<th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Status</th>
+<th class="py-sm px-md font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/50">
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-md px-md">
+<div class="font-body-md text-body-md text-on-surface font-semibold">Alice Wonderland</div>
+<div class="font-code text-code text-on-surface-variant mt-xs">alice@example.com</div>
+</td>
+<td class="py-md px-md font-body-md text-body-md text-on-surface">Rabbit Hole Inc.</td>
+<td class="py-md px-md font-body-md text-body-md text-on-surface-variant">Inbound</td>
+<td class="py-md px-md font-code text-code text-on-surface">$45,000</td>
+<td class="py-md px-md">
+<span class="inline-flex items-center px-sm py-xs rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#0F172A] text-primary border border-primary/30">
+                                    New
+                                </span>
+</td>
+<td class="py-md px-md text-right opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="text-on-surface-variant hover:text-primary p-xs"><span class="material-symbols-outlined text-[20px]">edit</span></button>
+<button class="text-on-surface-variant hover:text-error p-xs"><span class="material-symbols-outlined text-[20px]">delete</span></button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-md px-md">
+<div class="font-body-md text-body-md text-on-surface font-semibold">Bob Builder</div>
+<div class="font-code text-code text-on-surface-variant mt-xs">bob@construct.com</div>
+</td>
+<td class="py-md px-md font-body-md text-body-md text-on-surface">Construct Co.</td>
+<td class="py-md px-md font-body-md text-body-md text-on-surface-variant">Referral</td>
+<td class="py-md px-md font-code text-code text-on-surface">$120,000</td>
+<td class="py-md px-md">
+<span class="inline-flex items-center px-sm py-xs rounded-full text-[10px] font-bold uppercase tracking-wider bg-surface-container-highest text-secondary border border-secondary/30">
+                                    Contacted
+                                </span>
+</td>
+<td class="py-md px-md text-right opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="text-on-surface-variant hover:text-primary p-xs"><span class="material-symbols-outlined text-[20px]">edit</span></button>
+<button class="text-on-surface-variant hover:text-error p-xs"><span class="material-symbols-outlined text-[20px]">delete</span></button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-md px-md">
+<div class="font-body-md text-body-md text-on-surface font-semibold">Charlie Chaplin</div>
+<div class="font-code text-code text-on-surface-variant mt-xs">charlie@silent.film</div>
+</td>
+<td class="py-md px-md font-body-md text-body-md text-on-surface">Silent Films LLC</td>
+<td class="py-md px-md font-body-md text-body-md text-on-surface-variant">Outbound</td>
+<td class="py-md px-md font-code text-code text-on-surface">$8,500</td>
+<td class="py-md px-md">
+<span class="inline-flex items-center px-sm py-xs rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#2A170F] text-tertiary border border-tertiary/30">
+                                    Negotiating
+                                </span>
+</td>
+<td class="py-md px-md text-right opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="text-on-surface-variant hover:text-primary p-xs"><span class="material-symbols-outlined text-[20px]">edit</span></button>
+<button class="text-on-surface-variant hover:text-error p-xs"><span class="material-symbols-outlined text-[20px]">delete</span></button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-md px-md">
+<div class="font-body-md text-body-md text-on-surface font-semibold">Diana Prince</div>
+<div class="font-code text-code text-on-surface-variant mt-xs">diana@themyscira.gov</div>
+</td>
+<td class="py-md px-md font-body-md text-body-md text-on-surface">Amazonian Imports</td>
+<td class="py-md px-md font-body-md text-body-md text-on-surface-variant">Trade Show</td>
+<td class="py-md px-md font-code text-code text-on-surface">$250,000</td>
+<td class="py-md px-md">
+<span class="inline-flex items-center px-sm py-xs rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#0F172A] text-primary border border-primary/30">
+                                    New
+                                </span>
+</td>
+<td class="py-md px-md text-right opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="text-on-surface-variant hover:text-primary p-xs"><span class="material-symbols-outlined text-[20px]">edit</span></button>
+<button class="text-on-surface-variant hover:text-error p-xs"><span class="material-symbols-outlined text-[20px]">delete</span></button>
+</td>
+</tr>
+</tbody>
+</table>
+<div class="bg-surface-container border-t border-outline-variant p-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Showing 4 of 128 leads</span>
+<div class="flex items-center gap-xs">
+<button class="p-xs text-on-surface-variant hover:text-primary disabled:opacity-50"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="p-xs text-on-surface-variant hover:text-primary"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
